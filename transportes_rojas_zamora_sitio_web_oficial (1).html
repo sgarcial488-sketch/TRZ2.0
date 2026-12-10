@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportes Rojas Zamora (TRZ) | Autotransporte de Carga Federal en México</title>
+    <meta name="description" content="Transportes Rojas Zamora (TRZ). Autotransporte de carga federal con sede en Querétaro. Cobertura en Centro, Bajío y Norte, ruta especializada a Monterrey, Nuevo León. Caja seca y plataforma con rastreo satelital y permisos SCT.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Montserrat for strong industrial headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for crisp logistics icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind Custom Configuration matching TRZ Logo Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        trz: {
+                            red: '#E30613',
+                            darkred: '#B8000B',
+                            black: '#111111',
+                            charcoal: '#1A1A1A',
+                            gray: '#F4F5F7',
+                            silver: '#E2E4E9'
+                        }
+                    },
+                    boxShadow: {
+                        'trz': '0 10px 30px -5px rgba(227, 6, 19, 0.25)',
+                        'card': '0 10px 25px -5px rgba(0, 0, 0, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle patterns and animations */
+        .hero-bg {
+            background-color: #111111;
+            background-image: 
+                linear-gradient(to right, rgba(17, 17, 17, 0.94) 0%, rgba(17, 17, 17, 0.82) 55%, rgba(17, 17, 17, 0.65) 100%),
+                url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .speed-lines {
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(227, 6, 19, 0.05),
+                rgba(227, 6, 19, 0.05) 10px,
+                transparent 10px,
+                transparent 20px
+            );
+        }
+
+        @keyframes pulse-route {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.25); opacity: 0.7; }
+        }
+        .animate-route-dot {
+            animation: pulse-route 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-white text-trz-black font-sans antialiased selection:bg-trz-red selection:text-white">
+
+    <!-- Top Info Bar (Datos de contacto editables) -->
+    <div class="bg-trz-black text-white text-xs sm:text-sm py-2 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="flex items-center text-gray-300">
+                    <i class="fa-solid fa-location-dot text-trz-red mr-1.5"></i>
+                    Base Matriz: <strong class="text-white ml-1">Querétaro, Qro.</strong>
+                </span>
+                <span class="hidden md:inline-flex items-center text-gray-300">
+                    <i class="fa-solid fa-route text-trz-red mr-1.5"></i>
+                    Corredor Principal: <strong class="text-white ml-1">Querétaro ↔ Monterrey, N.L.</strong>
+                </span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <!-- DATOS OFICIALES DE CONTACTO -->
+                <a href="tel:+525543689248" class="hover:text-trz-red transition-colors flex items-center" title="Llamar a Transportes Rojas Zamora">
+                    <i class="fa-solid fa-phone text-trz-red mr-1.5"></i>
+                    <span class="font-medium">55 4368 9248</span>
+                </a>
+                <a href="https://wa.me/525543689248" target="_blank" rel="noopener noreferrer" class="hover:text-green-400 transition-colors flex items-center" title="Enviar mensaje por WhatsApp">
+                    <i class="fa-brands fa-whatsapp text-green-500 mr-1.5 text-sm"></i>
+                    <span class="hidden sm:inline font-medium">WhatsApp</span>
+                </a>
+                <a href="mailto:ventas@trzmx.com" class="hidden md:flex hover:text-trz-red transition-colors items-center">
+                    <i class="fa-solid fa-envelope text-trz-red mr-1.5"></i>
+                    <span>ventas@trzmx.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Barra de Navegación -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Logotipo SVG Vectorial Fiel al Logo TRZ -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-28 sm:w-32 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 420 175" class="w-full h-auto drop-shadow-sm" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo TRZ Transportes Rojas Zamora">
+                            <defs>
+                                <!-- Degradado metálico rojo a negro para la letra R -->
+                                <linearGradient id="trz-r-grad" x1="0%" y1="15%" x2="15%" y2="95%">
+                                    <stop offset="0%" stop-color="#FF1E27"/>
+                                    <stop offset="50%" stop-color="#D90411"/>
+                                    <stop offset="85%" stop-color="#3A0407"/>
+                                    <stop offset="100%" stop-color="#111111"/>
+                                </linearGradient>
+                                <!-- Degradado rojo brillante para las líneas superiores -->
+                                <linearGradient id="trz-red-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#FF1A24"/>
+                                    <stop offset="50%" stop-color="#E30613"/>
+                                    <stop offset="100%" stop-color="#B0000A"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Flechas Chevrón superiores izquierda -->
+                            <g fill="url(#trz-red-shine)" stroke="#111111" stroke-width="1.5" stroke-linejoin="round">
+                                <polygon points="22,12 34,12 24,22 34,32 22,32 12,22"/>
+                                <polygon points="38,12 50,12 40,22 50,32 38,32 28,22"/>
+                                <polygon points="54,12 66,12 56,22 66,32 54,32 44,22"/>
+                            </g>
+
+                            <!-- Líneas curvas aerodinámicas superiores -->
+                            <g stroke="#111111" stroke-width="1.5" stroke-linejoin="round">
+                                <!-- Arco superior principal -->
+                                <path d="M 72,12 L 185,12 C 255,12 315,32 348,68 L 332,68 C 302,38 248,22 185,22 L 72,22 L 62,17 Z" fill="url(#trz-red-shine)"/>
+                                <!-- Segundo arco -->
+                                <path d="M 65,24 L 185,24 C 245,24 295,40 324,68 L 308,68 C 282,45 236,32 185,32 L 72,32 Z" fill="url(#trz-red-shine)"/>
+                                <!-- Tercer arco interno -->
+                                <path d="M 225,36 C 262,42 286,52 300,68 L 285,68 C 272,56 252,47 225,42 Z" fill="url(#trz-red-shine)"/>
+                            </g>
+
+                            <!-- Letra T (Negro con contorno rojo) -->
+                            <g stroke-linejoin="round">
+                                <!-- Contorno rojo exterior -->
+                                <path d="M 16,38 L 168,38 L 168,66 L 114,66 L 114,165 L 68,165 L 68,66 L 16,66 Z" fill="#E30613" stroke="#990008" stroke-width="1.5"/>
+                                <!-- Relleno negro interior -->
+                                <path d="M 21,43 L 163,43 L 163,61 L 109,61 L 109,160 L 73,160 L 73,61 L 21,61 Z" fill="#141414"/>
+                            </g>
+
+                            <!-- Letra R (Degradado rojo hacia negro con borde rojo) -->
+                            <g stroke-linejoin="round">
+                                <!-- Contorno rojo exterior -->
+                                <path d="M 171,38 L 222,38 C 266,38 292,58 292,88 C 292,110 276,125 250,131 L 296,165 L 238,165 L 194,132 L 154,132 L 154,112 L 214,112 C 234,112 246,103 246,88 C 246,73 234,66 214,66 L 171,66 Z" fill="#E30613" stroke="#990008" stroke-width="1.5"/>
+                                <!-- Relleno degradado interior -->
+                                <path d="M 176,43 L 221,43 C 261,43 286,61 286,88 C 286,108 271,121 242,127 L 284,160 L 241,160 L 196,127 L 162,127 L 168,117 L 215,117 C 239,117 252,106 252,88 C 252,70 239,61 215,61 L 176,61 Z" fill="url(#trz-r-grad)"/>
+                            </g>
+
+                            <!-- Letra Z (Negro con contorno rojo) -->
+                            <g stroke-linejoin="round">
+                                <!-- Contorno rojo exterior -->
+                                <path d="M 278,72 L 408,72 L 408,95 L 336,141 L 408,141 L 408,165 L 268,165 L 268,143 L 342,96 L 278,96 Z" fill="#E30613" stroke="#990008" stroke-width="1.5"/>
+                                <!-- Relleno negro interior -->
+                                <path d="M 283,77 L 401,77 L 401,92 L 326,146 L 403,146 L 403,160 L 275,160 L 275,146 L 352,91 L 283,91 Z" fill="#141414"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col border-l-2 border-trz-red pl-3">
+                        <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-trz-black leading-none">TRANSPORTES</span>
+                        <span class="font-display font-black text-base sm:text-lg tracking-tight text-trz-red leading-tight">ROJAS ZAMORA</span>
+                    </div>
+                </a>
+
+                <!-- Navegación Desktop -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-trz-charcoal">
+                    <a href="#inicio" class="hover:text-trz-red transition-colors py-2">Inicio</a>
+                    <a href="#cobertura" class="hover:text-trz-red transition-colors py-2">Cobertura y Rutas</a>
+                    <a href="#flota" class="hover:text-trz-red transition-colors py-2">Flota y Carga</a>
+                    <a href="#seguridad" class="hover:text-trz-red transition-colors py-2">Seguridad y SCT</a>
+                    <a href="#contacto" class="hover:text-trz-red transition-colors py-2">Contacto</a>
+                </nav>
+
+                <!-- Botón CTA Desktop & Botón Menú Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="#contacto" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-trz-red hover:bg-trz-darkred text-white font-bold text-sm rounded-lg shadow-trz transition-all duration-200 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-file-invoice-dollar mr-2"></i>
+                        Solicitar Cotización
+                    </a>
+                    
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-trz-black hover:bg-gray-100 focus:outline-none" aria-label="Abrir menú">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#inicio" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-trz-black hover:bg-trz-gray hover:text-trz-red">Inicio</a>
+            <a href="#cobertura" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-trz-black hover:bg-trz-gray hover:text-trz-red">Cobertura y Rutas (Qro - Mty)</a>
+            <a href="#flota" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-trz-black hover:bg-trz-gray hover:text-trz-red">Flota: Caja Seca y Plataforma</a>
+            <a href="#seguridad" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-trz-black hover:bg-trz-gray hover:text-trz-red">Seguridad GPS y Permisos SCT</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-trz-black hover:bg-trz-gray hover:text-trz-red">Contacto</a>
+            <div class="pt-2">
+                <a href="#contacto" class="mobile-link w-full flex items-center justify-center px-5 py-3 bg-trz-red text-white font-bold rounded-lg shadow-md">
+                    <i class="fa-solid fa-truck-fast mr-2"></i> Solicitar Cotización Ahora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. SECCIÓN HERO (PORTADA) -->
+    <section id="inicio" class="hero-bg relative text-white overflow-hidden">
+        <!-- Acento diagonal rojo en el borde -->
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-trz-red/15 to-transparent pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+            <div class="max-w-3xl">
+                <!-- Badge superior -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-trz-red/20 border border-trz-red/50 text-white text-xs sm:text-sm font-semibold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-trz-red animate-ping"></span>
+                    <span>Autotransporte Público Federal • Base en Querétaro</span>
+                </div>
+
+                <!-- Título Impactante -->
+                <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight mb-6">
+                    Conectamos el <span class="text-trz-red">Centro y Bajío</span> con el <span class="text-trz-red">Norte</span> de México
+                </h1>
+
+                <!-- Subtítulo destacando Querétaro y Monterrey -->
+                <p class="text-gray-200 text-base sm:text-lg lg:text-xl leading-relaxed mb-8 font-normal">
+                    En <strong class="text-white">Transportes Rojas Zamora (TRZ)</strong> operamos desde nuestra base estratégica en <strong class="text-white">Querétaro</strong>, brindando soluciones logísticas seguras y puntuales con nuestra ruta especializada hacia <strong class="text-white underline decoration-trz-red decoration-2 underline-offset-4">Monterrey, Nuevo León</strong>. Flota versátil de <strong class="text-white">Caja Seca y Plataforma</strong> monitoreada las 24 horas.
+                </p>
+
+                <!-- Botones de Acción -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="#contacto" class="inline-flex items-center justify-center px-7 py-4 bg-trz-red hover:bg-trz-darkred text-white font-bold text-base rounded-xl shadow-trz transition-all duration-200 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-calculator mr-2.5"></i>
+                        Cotizar Flete Ahora
+                    </a>
+                    <a href="#cobertura" class="inline-flex items-center justify-center px-7 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/25 text-white font-bold text-base rounded-xl transition-all duration-200">
+                        <i class="fa-solid fa-map-location-dot mr-2.5 text-trz-red"></i>
+                        Ver Cobertura y Rutas
+                    </a>
+                </div>
+            </div>
+
+            <!-- Indicadores Clave (4 Pilares) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-white/15">
+                <div class="bg-trz-charcoal/90 backdrop-blur-md border border-white/10 rounded-xl p-4 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-trz-red/20 border border-trz-red/40 flex items-center justify-center flex-shrink-0 text-trz-red text-xl">
+                        <i class="fa-solid fa-building-flag"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-semibold tracking-wider">Matriz Operativa</p>
+                        <p class="text-white font-bold text-base">Sede en Querétaro</p>
+                    </div>
+                </div>
+
+                <div class="bg-trz-charcoal/90 backdrop-blur-md border border-trz-red/40 rounded-xl p-4 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-trz-red flex items-center justify-center flex-shrink-0 text-white text-xl">
+                        <i class="fa-solid fa-truck-arrow-right"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-red-300 uppercase font-semibold tracking-wider">Corredor Estelar</p>
+                        <p class="text-white font-bold text-base">Ruta Directa a Monterrey</p>
+                    </div>
+                </div>
+
+                <div class="bg-trz-charcoal/90 backdrop-blur-md border border-white/10 rounded-xl p-4 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-trz-red/20 border border-trz-red/40 flex items-center justify-center flex-shrink-0 text-trz-red text-xl">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-semibold tracking-wider">Control Total</p>
+                        <p class="text-white font-bold text-base">Rastreo Satelital 24/7</p>
+                    </div>
+                </div>
+
+                <div class="bg-trz-charcoal/90 backdrop-blur-md border border-white/10 rounded-xl p-4 flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-trz-red/20 border border-trz-red/40 flex items-center justify-center flex-shrink-0 text-trz-red text-xl">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-semibold tracking-wider">100% Regulado</p>
+                        <p class="text-white font-bold text-base">Permisos SCT Vigentes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE COBERTURA Y RUTAS ESTRATÉGICAS (ÉNFASIS QUERÉTARO - MONTERREY) -->
+    <section id="cobertura" class="py-16 sm:py-24 bg-trz-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de sección -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-trz-red font-bold uppercase tracking-widest text-xs sm:text-sm">Alcance Nacional Estratégico</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-trz-black mt-2 mb-4">
+                    Cobertura en Centro, Bajío y Norte del País
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg">
+                    Ubicados estratégicamente en el corazón industrial de <strong class="text-trz-black">Querétaro</strong>, enlazamos las principales zonas manufactureras con el polo industrial más importante del norte: <strong class="text-trz-black">Monterrey, Nuevo León</strong>.
+                </p>
+            </div>
+
+            <!-- Tarjeta Destacada: Corredor Especializado Querétaro <-> Monterrey -->
+            <div class="bg-trz-black text-white rounded-2xl shadow-xl overflow-hidden mb-12 border-b-4 border-trz-red">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Información del Corredor -->
+                    <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+                        <div class="inline-flex items-center gap-2 bg-trz-red text-white text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-md w-fit mb-4">
+                            <i class="fa-solid fa-star"></i> Ruta Principal y Especializada
+                        </div>
+                        <h3 class="font-display font-black text-2xl sm:text-3xl lg:text-4xl mb-4 leading-tight">
+                            Corredor Logístico Directo: <br>
+                            <span class="text-trz-red">Querétaro ↔ Monterrey, Nuevo León</span>
+                        </h3>
+                        <p class="text-gray-300 text-base leading-relaxed mb-6">
+                            Contamos con operación constante y salidas programadas desde Querétaro y el Bajío hacia el Área Metropolitana de Monterrey y sus parques industriales (Apodaca, Santa Catarina, Escobedo, Ciénega de Flores, Pesquería y Guadalupe).
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+                            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5">
+                                <i class="fa-solid fa-clock text-trz-red text-lg mb-1"></i>
+                                <h4 class="font-bold text-sm">Tiempos Óptimos</h4>
+                                <p class="text-xs text-gray-400">Tránsito directo vía Carretera 57 sin demoras innecesarias.</p>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5">
+                                <i class="fa-solid fa-industry text-trz-red text-lg mb-1"></i>
+                                <h4 class="font-bold text-sm">Parques Industriales</h4>
+                                <p class="text-xs text-gray-400">Experiencia en entregas JIT (Just-in-Time) y cedis.</p>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-xl p-3.5">
+                                <i class="fa-solid fa-arrows-left-right text-trz-red text-lg mb-1"></i>
+                                <h4 class="font-bold text-sm">Viajes Redondos</h4>
+                                <p class="text-xs text-gray-400">Disponibilidad de unidades tanto de ida como de retorno.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="#contacto" onclick="seleccionarRuta('Monterrey, Nuevo León')" class="inline-flex items-center px-6 py-3 bg-trz-red hover:bg-trz-darkred text-white font-bold rounded-xl transition-colors text-sm">
+                                Cotizar Ruta Querétaro - Monterrey <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Esquema Visual Interactivo del Corredor -->
+                    <div class="lg:col-span-5 bg-trz-charcoal p-8 sm:p-10 flex flex-col justify-center items-center relative border-t lg:border-t-0 lg:border-l border-white/10">
+                        <div class="w-full max-w-sm">
+                            <div class="text-center mb-6">
+                                <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold">Esquema de Conexión Troncal</span>
+                            </div>
+
+                            <!-- Nodo Norte: Monterrey -->
+                            <div class="relative bg-trz-black border-2 border-trz-red rounded-xl p-4 shadow-trz mb-2">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <span class="w-4 h-4 rounded-full bg-trz-red animate-route-dot"></span>
+                                        <div>
+                                            <span class="text-[11px] font-bold uppercase text-trz-red block">Destino Principal Norte</span>
+                                            <h4 class="font-display font-extrabold text-lg text-white">MONTERREY, N.L.</h4>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-flag-checkered text-trz-red text-xl"></i>
+                                </div>
+                                <p class="text-xs text-gray-400 mt-1 pl-7">Apodaca • Santa Catarina • Escobedo • Saltillo</p>
+                            </div>
+
+                            <!-- Línea conectora vertical -->
+                            <div class="flex flex-col items-center my-1">
+                                <div class="w-1 h-6 bg-gradient-to-b from-trz-red to-white/40"></div>
+                                <div class="bg-white/10 text-gray-300 text-[11px] font-semibold px-3 py-1 rounded-full border border-white/15">
+                                    <i class="fa-solid fa-road text-trz-red mr-1"></i> Corredor Carretera Federal 57
+                                </div>
+                                <div class="w-1 h-6 bg-gradient-to-b from-white/40 to-trz-red"></div>
+                            </div>
+
+                            <!-- Nodo Matriz: Querétaro -->
+                            <div class="relative bg-white text-trz-black border-2 border-white rounded-xl p-4 shadow-lg mb-2">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <span class="w-4 h-4 rounded-full bg-trz-black ring-4 ring-trz-red/30"></span>
+                                        <div>
+                                            <span class="text-[11px] font-extrabold uppercase text-trz-red block">Sede Matriz y Operaciones</span>
+                                            <h4 class="font-display font-black text-lg text-trz-black">QUERÉTARO, QRO.</h4>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-warehouse text-trz-black text-xl"></i>
+                                </div>
+                                <p class="text-xs text-gray-600 mt-1 pl-7">El Marqués • San Juan del Río • Corregidora</p>
+                            </div>
+
+                            <!-- Línea conectora inferior -->
+                            <div class="flex flex-col items-center my-1">
+                                <div class="w-0.5 h-5 bg-white/30"></div>
+                            </div>
+
+                            <!-- Nodo Centro / Bajío -->
+                            <div class="bg-white/5 border border-white/15 rounded-xl p-3.5 text-center">
+                                <span class="text-xs font-bold text-gray-200 block">Conexión Inmediata Centro y Bajío</span>
+                                <span class="text-[11px] text-gray-400">CDMX • EdoMex • Guanajuato • SLP • Aguascalientes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Tarjetas de Regiones Cubiertas -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Región 1: Bajío (Base) -->
+                <div class="bg-white rounded-2xl p-7 shadow-card border-t-4 border-trz-red hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-trz-red/10 text-trz-red flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-map-pin"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-display font-extrabold text-xl text-trz-black">Región Bajío</h3>
+                        <span class="text-xs font-bold bg-trz-red/10 text-trz-red px-2.5 py-0.5 rounded-full">Base Matriz</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Centro de operaciones en <strong class="text-trz-black">Querétaro</strong> con cobertura ágil en el corredor industrial del Bajío.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 font-medium">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Querétaro y San Juan del Río</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Guanajuato (Celaya, Irapuato, Silao, León)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> San Luis Potosí y Aguascalientes</li>
+                    </ul>
+                </div>
+
+                <!-- Región 2: Norte (Especialidad Monterrey) -->
+                <div class="bg-white rounded-2xl p-7 shadow-card border-t-4 border-trz-black hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-trz-black text-white flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-display font-extrabold text-xl text-trz-black">Región Norte</h3>
+                        <span class="text-xs font-bold bg-trz-black text-white px-2.5 py-0.5 rounded-full">Ruta Estelar</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Especialistas en el traslado de mercancía hacia el corazón industrial de <strong class="text-trz-black">Nuevo León</strong>.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 font-medium">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> <strong>Monterrey y Área Metropolitana, N.L.</strong></li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Saltillo y Ramos Arizpe, Coahuila</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Principales parques industriales del noreste</li>
+                    </ul>
+                </div>
+
+                <!-- Región 3: Centro -->
+                <div class="bg-white rounded-2xl p-7 shadow-card border-t-4 border-trz-red hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-trz-red/10 text-trz-red flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-city"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="font-display font-extrabold text-xl text-trz-black">Región Centro</h3>
+                        <span class="text-xs font-bold bg-gray-100 text-gray-700 px-2.5 py-0.5 rounded-full">Cobertura Activa</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Conexión directa desde y hacia los principales centros de distribución y consumo del centro del país.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700 font-medium">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Ciudad de México (CDMX)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Estado de México (Cuautitlán, Tultitlán, Toluca)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-trz-red mr-2 text-xs"></i> Hidalgo y corredores logísticos centrales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN DE FLOTA Y PRODUCTOS COMUNES TRANSPORTADOS -->
+    <section id="flota" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-trz-red font-bold uppercase tracking-widest text-xs sm:text-sm">Equipamiento Versátil</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-trz-black mt-2 mb-4">
+                    Nuestra Flota y Mercancías que Transportamos
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg">
+                    Disponemos de remolques de <strong class="text-trz-black">Caja Seca</strong> y <strong class="text-trz-black">Plataforma</strong> en óptimas condiciones mecánicas para adaptarnos a las necesidades específicas de tu industria.
+                </p>
+            </div>
+
+            <!-- Grid de 2 Tipos de Remolque -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                
+                <!-- TARJETA 1: REMOLQUE DE CAJA SECA -->
+                <div class="bg-trz-gray rounded-2xl overflow-hidden border border-gray-200 shadow-card flex flex-col">
+                    <!-- Cabecera visual de Caja Seca -->
+                    <div class="bg-trz-black text-white p-7 sm:p-8 relative overflow-hidden">
+                        <div class="absolute right-4 bottom-2 text-white/5 text-8xl pointer-events-none">
+                            <i class="fa-solid fa-trailer"></i>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-trz-red text-white text-xs font-extrabold uppercase px-3 py-1 rounded-md">Carga Cerrada y Protegida</span>
+                            <i class="fa-solid fa-box-archive text-trz-red text-2xl"></i>
+                        </div>
+                        <h3 class="font-display font-black text-2xl sm:text-3xl text-white">Remolque de Caja Seca</h3>
+                        <p class="text-gray-300 text-sm mt-2">
+                            Protección total contra el clima, polvo y agentes externos. Ideal para carga paletizada, estibable y de alto valor comercial.
+                        </p>
+                    </div>
+
+                    <!-- Especificaciones y Productos Comunes -->
+                    <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <!-- Especificaciones rápidas -->
+                            <div class="grid grid-cols-2 gap-3 mb-6">
+                                <div class="bg-white p-3 rounded-xl border border-gray-200">
+                                    <span class="text-xs text-gray-500 block">Tipo de Carga</span>
+                                    <span class="font-bold text-sm text-trz-black">Paletizada / A granel</span>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-gray-200">
+                                    <span class="text-xs text-gray-500 block">Seguridad</span>
+                                    <span class="font-bold text-sm text-trz-black">Sellos y Rastreo GPS</span>
+                                </div>
+                            </div>
+
+                            <h4 class="font-display font-bold text-base text-trz-black mb-4 flex items-center">
+                                <span class="w-2 h-5 bg-trz-red rounded-sm mr-2.5"></span>
+                                Productos Comunes Transportados en Caja Seca:
+                            </h4>
+
+                            <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-gears text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Autopartes y Manufactura Automotriz</strong>
+                                        <span class="text-xs text-gray-500">Componentes, refacciones y proveeduría Tier 1 y Tier 2.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-tv text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Electrónica y Electrodomésticos</strong>
+                                        <span class="text-xs text-gray-500">Línea blanca, equipos eléctricos y aparatos embalados.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-cart-flatbed text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Productos de Consumo Masivo y Retail</strong>
+                                        <span class="text-xs text-gray-500">Mercancía general paletizada para tiendas y centros de distribución.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-wheat-awn text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Abarrotes No Perecederos y Bebidas</strong>
+                                        <span class="text-xs text-gray-500">Alimentos enlatados, secos, embotellados e insumos alimenticios.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-scroll text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Papel, Cartón, Plásticos y Textiles</strong>
+                                        <span class="text-xs text-gray-500">Empaques industriales, rollos de papel, resinas y ropa.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="#contacto" onclick="seleccionarEquipo('Caja Seca')" class="w-full inline-flex items-center justify-center px-5 py-3.5 bg-trz-black hover:bg-trz-red text-white font-bold text-sm rounded-xl transition-colors duration-200">
+                            Cotizar Unidad en Caja Seca <i class="fa-solid fa-chevron-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2: REMOLQUE DE PLATAFORMA -->
+                <div class="bg-trz-gray rounded-2xl overflow-hidden border border-gray-200 shadow-card flex flex-col">
+                    <!-- Cabecera visual de Plataforma -->
+                    <div class="bg-trz-charcoal text-white p-7 sm:p-8 relative overflow-hidden border-b-4 border-trz-red">
+                        <div class="absolute right-4 bottom-2 text-white/5 text-8xl pointer-events-none">
+                            <i class="fa-solid fa-truck-ramp-box"></i>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-white text-trz-black text-xs font-extrabold uppercase px-3 py-1 rounded-md">Carga Pesada y Maniobra Abierta</span>
+                            <i class="fa-solid fa-layer-group text-trz-red text-2xl"></i>
+                        </div>
+                        <h3 class="font-display font-black text-2xl sm:text-3xl text-white">Remolque de Plataforma</h3>
+                        <p class="text-gray-300 text-sm mt-2">
+                            Diseñada para carga pesada, voluminosa o que requiere maniobras laterales y superiores mediante grúa o montacargas.
+                        </p>
+                    </div>
+
+                    <!-- Especificaciones y Productos Comunes -->
+                    <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <!-- Especificaciones rápidas -->
+                            <div class="grid grid-cols-2 gap-3 mb-6">
+                                <div class="bg-white p-3 rounded-xl border border-gray-200">
+                                    <span class="text-xs text-gray-500 block">Maniobra</span>
+                                    <span class="font-bold text-sm text-trz-black">Lateral / Superior (Grúa)</span>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-gray-200">
+                                    <span class="text-xs text-gray-500 block">Sujeción</span>
+                                    <span class="font-bold text-sm text-trz-black">Bandas, cadenas y lonas</span>
+                                </div>
+                            </div>
+
+                            <h4 class="font-display font-bold text-base text-trz-black mb-4 flex items-center">
+                                <span class="w-2 h-5 bg-trz-red rounded-sm mr-2.5"></span>
+                                Productos Comunes Transportados en Plataforma:
+                            </h4>
+
+                            <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-industry text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Acero y Productos Siderúrgicos</strong>
+                                        <span class="text-xs text-gray-500">Rollos de acero, varilla corrugada, perfiles, vigas y placas metálicas.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-tractor text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Maquinaria Industrial y Agrícola</strong>
+                                        <span class="text-xs text-gray-500">Equipos pesados, transformadores, motores y maquinaria especializada.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-trowel-bricks text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Materiales de Construcción</strong>
+                                        <span class="text-xs text-gray-500">Block, cemento paletizado, estructuras metálicas y prefabricados.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-grip-lines text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Tubería Industrial y de Conducción</strong>
+                                        <span class="text-xs text-gray-500">Tubería de acero, PVC de gran diámetro y ductos de gran longitud.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start bg-white p-3 rounded-xl border border-gray-100 shadow-sm">
+                                    <i class="fa-solid fa-tree text-trz-red mt-0.5 mr-3 text-base"></i>
+                                    <div>
+                                        <strong class="text-trz-black block">Madera, Tarimas y Carga Sobredimensionada</strong>
+                                        <span class="text-xs text-gray-500">Paquetes de madera aserrada, tableros y carga de dimensiones especiales.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="#contacto" onclick="seleccionarEquipo('Plataforma')" class="w-full inline-flex items-center justify-center px-5 py-3.5 bg-trz-red hover:bg-trz-darkred text-white font-bold text-sm rounded-xl transition-colors duration-200">
+                            Cotizar Unidad en Plataforma <i class="fa-solid fa-chevron-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEGURIDAD Y CUMPLIMIENTO NORMATIVO (GPS + PERMISOS SCT) -->
+    <section id="seguridad" class="py-16 sm:py-24 bg-trz-black text-white relative overflow-hidden">
+        <!-- Textura sutil de líneas de velocidad -->
+        <div class="absolute inset-0 speed-lines pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Texto Principal -->
+                <div class="lg:col-span-5">
+                    <span class="text-trz-red font-bold uppercase tracking-widest text-xs sm:text-sm">Confianza y Legalidad</span>
+                    <h2 class="font-display font-black text-3xl sm:text-4xl mt-2 mb-5 leading-tight">
+                        Tu Carga Protegida bajo los Más Altos Estándares
+                    </h2>
+                    <p class="text-gray-300 text-base leading-relaxed mb-6">
+                        En <strong class="text-white">Transportes Rojas Zamora</strong> sabemos que la seguridad de tu mercancía y el cumplimiento legal son indispensables para la continuidad de tu cadena de suministro.
+                    </p>
+                    <div class="p-5 rounded-xl bg-white/5 border-l-4 border-trz-red">
+                        <p class="text-sm text-gray-200 italic">
+                            "Operamos con total transparencia y respaldo normativo federal en cada kilómetro recorrido desde Querétaro hasta Monterrey y todo el corredor Centro-Bajío-Norte."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjetas de Seguridad y Normatividad -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    
+                    <!-- Pilar 1: Rastreo Satelital -->
+                    <div class="bg-trz-charcoal border border-white/10 rounded-2xl p-6 hover:border-trz-red/60 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-trz-red text-white flex items-center justify-center text-xl mb-4 shadow-trz">
+                            <i class="fa-solid fa-satellite"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl mb-2">Rastreo Satelital GPS 24/7</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Todas nuestras unidades cuentan con sistema de geolocalización satelital en tiempo real y monitoreo activo en ruta para brindarte visibilidad continua del estatus de tu embarque.
+                        </p>
+                    </div>
+
+                    <!-- Pilar 2: Permisos SCT -->
+                    <div class="bg-trz-charcoal border border-white/10 rounded-2xl p-6 hover:border-trz-red/60 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-trz-red text-white flex items-center justify-center text-xl mb-4 shadow-trz">
+                            <i class="fa-solid fa-stamp"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl mb-2">Permisos SCT Vigentes</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Cumplimos rigurosamente con todos los permisos y regulaciones de la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT/SCT) para el Autotransporte Público Federal de Carga.
+                        </p>
+                    </div>
+
+                    <!-- Pilar 3: Operadores Calificados -->
+                    <div class="bg-trz-charcoal border border-white/10 rounded-2xl p-6 hover:border-trz-red/60 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 text-trz-red flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-id-card-clip"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl mb-2">Operadores Certificados</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Personal con licencia federal vigente, amplia experiencia en carreteras federales (especialmente la ruta Querétaro - Monterrey) y capacitación en manejo defensivo.
+                        </p>
+                    </div>
+
+                    <!-- Pilar 4: Mantenimiento Preventivo -->
+                    <div class="bg-trz-charcoal border border-white/10 rounded-2xl p-6 hover:border-trz-red/60 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 text-trz-red flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-wrench"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl mb-2">Mantenimiento Preventivo</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Programa estricto de inspección físico-mecánica en tractocamiones y remolques (caja seca y plataforma) para garantizar entregas puntuales sin contratiempos.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FORMULARIO DE CONTACTO Y COTIZACIÓN -->
+    <section id="contacto" class="py-16 sm:py-24 bg-trz-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-trz-red font-bold uppercase tracking-widest text-xs sm:text-sm">Atención Personalizada</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-trz-black mt-2 mb-4">
+                    Solicita tu Cotización de Flete
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg">
+                    Compártenos los detalles de tu carga y ruta. Nuestro equipo comercial en Querétaro te responderá a la brevedad con una propuesta competitiva.
+                <!-- Columna Izquierda: Información de Contacto Oficial -->
+                <div class="lg:col-span-5 bg-trz-black text-white rounded-2xl p-8 sm:p-9 shadow-xl">
+                    <h3 class="font-display font-extrabold text-2xl mb-2">Información de Contacto</h3>
+                    <p class="text-gray-400 text-sm mb-8">
+                        Comunícate directamente con nuestras oficinas centrales en Querétaro por teléfono, WhatsApp o correo electrónico, o envíanos tus requerimientos en el formulario.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Ubicación -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-trz-red/20 text-trz-red flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-300 uppercase tracking-wider">Base Matriz</h4>
+                                <p class="text-white font-semibold text-base mt-0.5">Santiago de Querétaro, Querétaro, México</p>
+                                <p class="text-xs text-gray-400 mt-0.5">Cobertura Centro, Bajío y Norte (Ruta directa a Monterrey, N.L.)</p>
+                            </div>
+                        </div>
+
+                        <!-- Teléfono / WhatsApp -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-trz-red/20 text-trz-red flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-300 uppercase tracking-wider">Teléfono / WhatsApp</h4>
+                                <a href="tel:+525543689248" class="text-white hover:text-trz-red transition-colors font-bold text-lg mt-0.5 block">
+                                    55 4368 9248
+                                </a>
+                                <div class="flex flex-wrap gap-2 mt-2">
+                                    <a href="tel:+525543689248" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-trz-red text-white text-xs font-semibold transition-colors">
+                                        <i class="fa-solid fa-phone"></i> Llamar ahora
+                                    </a>
+                                    <a href="https://wa.me/525543689248?text=Hola%20Transportes%20Rojas%20Zamora%2C%20me%20interesa%20cotizar%20un%20flete." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-semibold transition-colors">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i> Cotizar por WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Correo Electrónico -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-trz-red/20 text-trz-red flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-300 uppercase tracking-wider">Correo Electrónico de Ventas</h4>
+                                <a href="mailto:ventas@trzmx.com" class="text-white hover:text-trz-red transition-colors font-bold text-base mt-0.5 block break-all">
+                                    ventas@trzmx.com
+                                </a>
+                                <p class="text-xs text-gray-400 mt-0.5">Atención a cotizaciones y requerimientos comerciales</p>
+                            </div>
+                        </div>
+
+                        <!-- Horario -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-trz-red/20 text-trz-red flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-300 uppercase tracking-wider">Operación y Monitoreo</h4>
+                                <p class="text-white font-semibold text-base mt-0.5">Monitoreo Satelital 24/7 los 365 días</p>
+                                <p class="text-xs text-gray-400 mt-0.5">Atención comercial: Lunes a Sábado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Interactivo -->
+                <div class="lg:col-span-7 bg-white rounded-2xl p-8 sm:p-10 shadow-card border border-gray-200">
+                    
+                    <!-- Mensaje de Confirmación (Oculto por defecto) -->
+                    <div id="form-success-message" class="hidden mb-6 bg-green-50 border-l-4 border-green-600 p-5 rounded-xl">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-600 text-2xl mt-0.5"></i>
+                            <div>
+                                <h4 class="font-display font-bold text-green-900 text-lg">¡Solicitud de Cotización Enviada!</h4>
+                                <p class="text-green-800 text-sm mt-1" id="success-details">
+                                    Gracias por contactar a <strong>Transportes Rojas Zamora (TRZ)</strong>. Hemos recibido los datos de tu embarque y un ejecutivo se comunicará contigo muy pronto.
+                                </p>
+                                <button type="button" id="reset-form-btn" class="mt-3 text-xs font-bold text-green-900 underline hover:text-green-700">
+                                    Enviar otra cotización
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mensaje de Error de Validación (Oculto por defecto) -->
+                    <div id="form-error-message" class="hidden mb-6 bg-red-50 border-l-4 border-trz-red p-4 rounded-xl text-sm text-red-800 flex items-center gap-3">
+                        <i class="fa-solid fa-triangle-exclamation text-trz-red text-lg"></i>
+                        <span id="error-text">Por favor completa todos los campos obligatorios marcados con *.</span>
+                    </div>
+
+                    <form id="quote-form" class="space-y-5" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Nombre / Empresa -->
+                            <div>
+                                <label for="nombre" class="block text-sm font-bold text-trz-black mb-1.5">Nombre y Empresa <span class="text-trz-red">*</span></label>
+                                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ing. Carlos Méndez - Aceros del Norte"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                            </div>
+
+                            <!-- Teléfono -->
+                            <div>
+                                <label for="telefono" class="block text-sm font-bold text-trz-black mb-1.5">Teléfono / WhatsApp <span class="text-trz-red">*</span></label>
+                                <input type="tel" id="telefono" name="telefono" required placeholder="Ej. 442 123 4567"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Correo Electrónico -->
+                            <div>
+                                <label for="email" class="block text-sm font-bold text-trz-black mb-1.5">Correo Electrónico <span class="text-trz-red">*</span></label>
+                                <input type="email" id="email" name="email" required placeholder="logistica@tuempresa.com"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                            </div>
+
+                            <!-- Tipo de Equipo Requerido -->
+                            <div>
+                                <label for="equipo" class="block text-sm font-bold text-trz-black mb-1.5">Tipo de Remolque <span class="text-trz-red">*</span></label>
+                                <select id="equipo" name="equipo" required
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm bg-white focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                                    <option value="Caja Seca">Caja Seca (Carga cerrada / paletizada)</option>
+                                    <option value="Plataforma">Plataforma (Carga pesada / acero / maquinaria)</option>
+                                    <option value="Ambos / Por definir">Ambos / Requiere asesoría</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Origen (Por defecto Querétaro) -->
+                            <div>
+                                <label for="origen" class="block text-sm font-bold text-trz-black mb-1.5">Ciudad de Origen <span class="text-trz-red">*</span></label>
+                                <input type="text" id="origen" name="origen" required value="Querétaro, Qro."
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm font-medium bg-gray-50 focus:bg-white focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                            </div>
+
+                            <!-- Destino (Sugerencia Monterrey, N.L.) -->
+                            <div>
+                                <label for="destino" class="block text-sm font-bold text-trz-black mb-1.5">Ciudad de Destino <span class="text-trz-red">*</span></label>
+                                <input type="text" id="destino" name="destino" required placeholder="Ej. Monterrey, Nuevo León"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Tipo de mercancía y peso aproximado -->
+                        <div>
+                            <label for="mercancia" class="block text-sm font-bold text-trz-black mb-1.5">Tipo de Mercancía y Peso Aproximado <span class="text-trz-red">*</span></label>
+                            <input type="text" id="mercancia" name="mercancia" required placeholder="Ej. 20 toneladas de rollos de acero / 24 tarimas de autopartes"
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all">
+                        </div>
+
+                        <!-- Mensaje adicional -->
+                        <div>
+                            <label for="mensaje" class="block text-sm font-bold text-trz-black mb-1.5">Detalles Adicionales o Frecuencia de Viajes</label>
+                            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Indícanos fecha estimada de carga, dimensiones especiales o si requieres viajes recurrentes..."
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:outline-none focus:border-trz-red focus:ring-2 focus:ring-trz-red/20 transition-all"></textarea>
+                        </div>
+
+                        <!-- Botón de Envío -->
+                        <button type="submit" class="w-full py-4 px-6 bg-trz-red hover:bg-trz-darkred text-white font-display font-extrabold text-base rounded-xl shadow-trz transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Enviar Solicitud de Cotización
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-trz-black text-white border-t-4 border-trz-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Columna 1: Logo y Resumen -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-28 bg-white/95 p-2 rounded-lg">
+                            <svg viewBox="0 0 420 175" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TRZ Logo">
+                                <g fill="#E30613" stroke="#111111" stroke-width="1.5" stroke-linejoin="round">
+                                    <polygon points="22,12 34,12 24,22 34,32 22,32 12,22"/>
+                                    <polygon points="38,12 50,12 40,22 50,32 38,32 28,22"/>
+                                    <polygon points="54,12 66,12 56,22 66,32 54,32 44,22"/>
+                                    <path d="M 72,12 L 185,12 C 255,12 315,32 348,68 L 332,68 C 302,38 248,22 185,22 L 72,22 L 62,17 Z"/>
+                                    <path d="M 65,24 L 185,24 C 245,24 295,40 324,68 L 308,68 C 282,45 236,32 185,32 L 72,32 Z"/>
+                                    <path d="M 225,36 C 262,42 286,52 300,68 L 285,68 C 272,56 252,47 225,42 Z"/>
+                                </g>
+                                <path d="M 16,38 L 168,38 L 168,66 L 114,66 L 114,165 L 68,165 L 68,66 L 16,66 Z" fill="#E30613"/>
+                                <path d="M 21,43 L 163,43 L 163,61 L 109,61 L 109,160 L 73,160 L 73,61 L 21,61 Z" fill="#141414"/>
+                                <path d="M 171,38 L 222,38 C 266,38 292,58 292,88 C 292,110 276,125 250,131 L 296,165 L 238,165 L 194,132 L 154,132 L 154,112 L 214,112 C 234,112 246,103 246,88 C 246,73 234,66 214,66 L 171,66 Z" fill="#E30613"/>
+                                <path d="M 278,72 L 408,72 L 408,95 L 336,141 L 408,141 L 408,165 L 268,165 L 268,143 L 342,96 L 278,96 Z" fill="#E30613"/>
+                                <path d="M 283,77 L 401,77 L 401,92 L 326,146 L 403,146 L 403,160 L 275,160 L 275,146 L 352,91 L 283,91 Z" fill="#141414"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-display font-black text-xl tracking-tight text-white block leading-none">TRANSPORTES</span>
+                            <span class="font-display font-black text-xl tracking-tight text-trz-red block leading-tight">ROJAS ZAMORA</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-md mb-5">
+                        Empresa orgullosamente establecida en <strong class="text-white">Querétaro</strong>, dedicada al autotransporte público federal de carga general. Conectamos el Centro y Bajío con el Norte del país, especializándonos en el corredor <strong class="text-white">Querétaro – Monterrey, Nuevo León</strong>.
+                    </p>
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold text-gray-300 bg-white/5 px-3.5 py-2 rounded-lg border border-white/10">
+                        <i class="fa-solid fa-shield-halved text-trz-red"></i>
+                        <span>Autotransporte Federal con Permisos SCT Vigentes y Rastreo Satelital 24/7</span>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-display font-bold text-base text-white uppercase tracking-wider mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#inicio" class="hover:text-trz-red transition-colors">Inicio</a></li>
+                        <li><a href="#cobertura" class="hover:text-trz-red transition-colors">Cobertura Centro, Bajío y Norte</a></li>
+                        <li><a href="#cobertura" class="hover:text-trz-red transition-colors">Corredor Querétaro - Monterrey</a></li>
+                        <li><a href="#flota" class="hover:text-trz-red transition-colors">Flota: Caja Seca y Plataforma</a></li>
+                        <li><a href="#seguridad" class="hover:text-trz-red transition-colors">Seguridad GPS y Normatividad SCT</a></li>
+                        <li><a href="#contacto" class="hover:text-trz-red transition-colors">Solicitar Cotización</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Servicios y Contacto -->
+                    <div class="mt-5 pt-4 border-t border-white/10 text-xs text-gray-400 space-y-1.5">
+                        <p><strong class="text-white">Sede:</strong> Querétaro, Qro.</p>
+                        <p>
+                            <strong class="text-white">Tel / WhatsApp:</strong> 
+                            <a href="tel:+525543689248" class="hover:text-trz-red transition-colors">55 4368 9248</a> 
+                            (<a href="https://wa.me/525543689248" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:underline">WhatsApp</a>)
+                        </p>
+                        <p>
+                            <strong class="text-white">Correo:</strong> 
+                            <a href="mailto:ventas@trzmx.com" class="hover:text-trz-red transition-colors">ventas@trzmx.com</a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Barra inferior de derechos -->
+            <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>&copy; <span id="current-year"></span> <strong>Transportes Rojas Zamora (TRZ)</strong>. Todos los derechos reservados.</p>
+                <p>Autotransporte Público Federal de Carga • Querétaro, México.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interactividad, selección rápida y validación de formulario -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Año dinámico en el footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Menú móvil desplegable
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. Validación y envío interactivo del formulario de cotización
+            const quoteForm = document.getElementById('quote-form');
+            const successBox = document.getElementById('form-success-message');
+            const successDetails = document.getElementById('success-details');
+            const errorBox = document.getElementById('form-error-message');
+            const errorText = document.getElementById('error-text');
+            const resetFormBtn = document.getElementById('reset-form-btn');
+
+            quoteForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Ocultar mensajes previos
+                errorBox.classList.add('hidden');
+                successBox.classList.add('hidden');
+
+                // Obtener valores
+                const nombre = document.getElementById('nombre').value.trim();
+                const telefono = document.getElementById('telefono').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const equipo = document.getElementById('equipo').value;
+                const origen = document.getElementById('origen').value.trim();
+                const destino = document.getElementById('destino').value.trim();
+                const mercancia = document.getElementById('mercancia').value.trim();
+
+                // Validación básica
+                if (!nombre || !telefono || !email || !origen || !destino || !mercancia) {
+                    errorText.textContent = 'Por favor completa todos los campos obligatorios marcados con *.';
+                    errorBox.classList.remove('hidden');
+                    errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    return;
+                }
+
+                // Validación de formato de correo
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    errorText.textContent = 'Por favor ingresa un correo electrónico válido.';
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                // Mostrar confirmación personalizada sin usar alert()
+                successDetails.innerHTML = `
+                    Gracias <strong>${nombre}</strong>. Hemos registrado tu solicitud de cotización para unidad tipo <strong>${equipo}</strong> en la ruta <strong>${origen} → ${destino}</strong> (${mercancia}). Nuestro equipo comercial (<strong>ventas@trzmx.com</strong> / <strong>55 4368 9248</strong>) se comunicará contigo al teléfono <strong>${telefono}</strong> o correo <strong>${email}</strong>.
+                `;
+                
+                quoteForm.classList.add('hidden');
+                successBox.classList.remove('hidden');
+                successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+
+            // Botón para enviar otra cotización
+            resetFormBtn.addEventListener('click', () => {
+                quoteForm.reset();
+                document.getElementById('origen').value = 'Querétaro, Qro.';
+                successBox.classList.add('hidden');
+                quoteForm.classList.remove('hidden');
+            });
+        });
+
+        // Funciones auxiliares para pre-llenar el formulario desde botones de ruta o equipo
+        function seleccionarEquipo(tipoEquipo) {
+            const selectEquipo = document.getElementById('equipo');
+            if (selectEquipo) {
+                selectEquipo.value = tipoEquipo;
+            }
+        }
+
+        function seleccionarRuta(destinoPredefinido) {
+            const inputOrigen = document.getElementById('origen');
+            const inputDestino = document.getElementById('destino');
+            if (inputOrigen && !inputOrigen.value) {
+                inputOrigen.value = 'Querétaro, Qro.';
+            }
+            if (inputDestino) {
+                inputDestino.value = destinoPredefinido;
+            }
+        }
+    </script>
+</body>
+</html>
